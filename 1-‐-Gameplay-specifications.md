@@ -13,7 +13,7 @@
 BackTrack is a cooperative navigation game where two players control a single block moving on a 3x3 grid. Players must coordinate to avoid obstacles ("walls") that advance toward them while collecting bonuses and managing penalties to achieve the highest possible score.
 
 
-![Rough sketch of core gameplay](https://freeimage.host/i/Knd3kmu)
+![Rough sketch of core gameplay](https://iili.io/Knd3kmu.gif)
 
 
 ## Gameplay Mechanics
