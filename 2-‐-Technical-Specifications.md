@@ -1,9 +1,9 @@
-# BackTrack - Appendix B: Technical Specifications & Deployment
+# BackTrack - Technical Specifications & Deployment
 
 ## Technology Stack
 
 ### Core Technologies
-- **Frontend Framework:** Next.js
+- **Frontend Framework:** Nuxt.js (Vue.js)
 - **3D Rendering:** Three.js
 - **Platform:** Web browser
 - **Language:** JavaScript/TypeScript
@@ -69,10 +69,9 @@
 
 ### Session Management
 1. **Welcome Screen:** Player name entry interface
-2. **Character Selection:** Quick visual customization
-3. **Gameplay:** 4:30 minute session
-4. **Results Display:** Score and ranking feedback
-5. **Quick Reset:** Immediate availability for next players
+2. **Gameplay:** 4:30 minute session
+3. **Results Display:** Score and ranking feedback
+4. **Quick Reset:** Immediate availability for next players
 
 ### Optimization Goals
 - **Fast Transitions:** Minimal time between sessions
