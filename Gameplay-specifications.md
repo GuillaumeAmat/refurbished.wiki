@@ -1,9 +1,9 @@
-# BackTrack - Gameplay Specifications
+# BackTrack - Core Gameplay Specifications
 
 ## Project Overview
 
 **Genre:** Cooperative arcade game  
-**Platform:** Web browser (Next.js + Three.js)  
+**Platform:** Web browser (Nuxt.js + Three.js)  
 **Players:** 2 players, local co-op  
 **Duration:** ~4:30 minutes (length of "Come Together" by Goldfish)  
 **Target:** Corporate event entertainment - easy to learn, hard to master  
@@ -17,7 +17,7 @@ BackTrack is a cooperative navigation game where two players control a single bl
 ### Player Controls
 - **Player 1:** Vertical movement only (up/down)
 - **Player 2:** Horizontal movement only (left/right)
-- **Priority System:** No diagonal movement - one direction takes priority when both inputs occur simultaneously
+- **Priority System:** No diagonal movement - first input detected takes priority when both players input simultaneously
 - **Movement:** Quick animation between grid positions (prioritizing responsiveness)
 - **Shared Controls:** Both players control the same block collaboratively
 
@@ -29,8 +29,11 @@ BackTrack is a cooperative navigation game where two players control a single bl
 
 ### Obstacles (Walls)
 - **Structure:** Each wall covers the 3x3 grid with filled and empty spaces
+- **Movement:** Continuous advancement from right to left
+- **Speed:** Constant base speed, can accelerate via malus effects or specific months
 - **Passage:** Players can only move through empty spaces
 - **Timing:** Players must position before wall reaches their level
+- **Collision Detection:** Tested when wall reaches the player block's position on the path
 - **Collision:** Touching filled spaces breaks combo and reduces score
 - **Variety:** Any combination of filled/empty spaces possible
 
@@ -50,45 +53,49 @@ BackTrack is a cooperative navigation game where two players control a single bl
 - **Score Multipliers:** Significantly increase combo value or score multiplier
 - **Gameplay Penalty:** Negative effects that make the game temporarily harder
 - **Voluntary Risk:** Players choose to collect for better scores despite added difficulty
+- **Visual Distinction:** Different appearance from neutral bonuses (design TBD)
 - **Examples of Effects:**
   - Control Inversion: Reverse movement controls temporarily
   - Perspective Rotation: Rotate view temporarily  
   - Speed Increase: Faster obstacle advancement
   - Visual Effects: Screen shake, blur, etc.
 
-**Strategic Decision:** Conservative players can avoid malus collectibles for safer gameplay, while score-focused players will deliberately collect them to maximize points despite increased risk of combo loss.
+**Strategic Decision:** Conservative players can avoid malus collectibles for safer gameplay, while score-focused players will deliberately collect them to maximize points despite increased risk of combo loss. In rare cases, level design may force collection when only one path is available.
 
 ### Scoring System
-- **Combo System:** Consecutive successful wall passages increase multiplier
+- **Quarterly Structure:** Game divided into 4 quarters (Q1-Q4)
+- **Quarterly Score:** Points earned during current quarter
+- **Total Score:** Sum of 4 quarterly sub-scores
+- **Combo Multiplier:** Consecutive successful wall passages increase multiplier within each quarter
+- **Combo Reset:** Combo resets after each quarter completion
 - **Shared Score:** Both players contribute to single team score
-- **Real-time Display:** Score visible during gameplay
+- **Real-time Display:** Quarterly score, total score, and current multiplier visible during gameplay
 - **Penalty:** Failed passages reset combo and reduce score
 - **Optimization:** Risk-taking with penalties can yield higher scores
 
 ### Difficulty Progression
-- **Timeline:** Game represents 12 months of a corporate year
+- **Timeline:** Game represents 12 months divided into 4 quarters
+- **Quarter Transitions:** Brief slowdowns between quarters for visual/thematic transitions
 - **Gradual Increase:** Obstacles become more complex and frequent
-- **Seasonal Difficulty:** October-December significantly harder (corporate rush period)
-- **Learning Curve:** January starts very progressively for intuitive learning
+- **Seasonal Difficulty:** Q4 (Oct-Dec) significantly harder (corporate rush period)
+- **Learning Curve:** Q1 starts progressively for intuitive learning
 - **Music Sync:** Difficulty aligns with "Come Together" intensity (nice-to-have)
 
 ## Game Flow
 
 ### Session Structure
-1. **Welcome Screen:** Player name entry, character selection interface
-2. **Quick Instructions:** Brief explanation of controls and objectives
-3. **Gameplay:** 4:30 minute run through 12 months
-4. **Results:** Final score display and leaderboard position
-5. **Quick Restart:** Minimal downtime between sessions
+1. **Welcome Screen:** Player name entry interface
+2. **Gameplay:** 4:30 minute run through 12 months (4 quarters)
+3. **Results:** Final score display and leaderboard position
+4. **Quick Restart:** Minimal downtime between sessions
 
 ### Learning Integration
-- **Progressive January:** First 30 seconds introduce core mechanics naturally
+- **Progressive Q1:** First quarter introduces core mechanics naturally
 - **Intuitive Design:** Players learn by playing rather than reading
 - **Bonus/Penalty Introduction:** Early examples with low risk
-- **Optional Info Screen:** Quick bonus/penalty reference available
 
 ### End Conditions
-- **Time-based:** Game ends when song concludes
+- **Time-based:** Game ends when "Come Together" song concludes
 - **Completion:** Players can survive entire corporate year
 - **Failure Recovery:** No "game over" - only score/combo loss
 
