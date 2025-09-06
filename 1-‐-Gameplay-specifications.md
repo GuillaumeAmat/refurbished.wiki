@@ -5,7 +5,7 @@
 **Genre:** Cooperative arcade game  
 **Platform:** Web browser (Nuxt.js + Three.js)  
 **Players:** 2 players, local co-op  
-**Duration:** ~4:30 minutes (length of "Come Together" by Goldfish)  
+**Duration:** ~3:34 minutes (length of "Come Together" by Goldfish)  
 **Target:** Corporate event entertainment - easy to learn, hard to master  
 
 ## Core Concept
@@ -28,7 +28,7 @@ BackTrack is a cooperative navigation game where two players control a single bl
 ### Game Field
 - **Grid:** 3x3 movement area (9 total positions)
 - **View:** Isometric 45-degree perspective
-- **Direction:** Obstacles advance from right to left
+- **Direction:** Obstacles advance from left to right
 - **Visibility:** 2-3 upcoming obstacles visible for planning
 
 ### Obstacles (Walls)
@@ -56,7 +56,7 @@ BackTrack is a cooperative navigation game where two players control a single bl
 **Risk/Reward Collectibles (Malus)**
 - **Score Multipliers:** Significantly increase combo value or score multiplier
 - **Gameplay Penalty:** Negative effects that make the game temporarily harder
-- **Voluntary Risk:** Players choose to collect for better scores despite added difficulty
+- **Voluntary Risk:** Players choose to collect for better scores despite added difficulty (named _Sabotage!_?)
 - **Visual Distinction:** Different appearance from neutral bonuses (design TBD)
 - **Examples of Effects:**
   - Control Inversion: Reverse movement controls temporarily
@@ -89,7 +89,7 @@ BackTrack is a cooperative navigation game where two players control a single bl
 
 ### Session Structure
 1. **Welcome Screen:** Player name entry interface
-2. **Gameplay:** 4:30 minute run through 12 months (4 quarters)
+2. **Gameplay:** 3:34 minute run through 12 months (4 quarters)
 3. **Results:** Final score display and leaderboard position
 4. **Quick Restart:** Minimal downtime between sessions
 
